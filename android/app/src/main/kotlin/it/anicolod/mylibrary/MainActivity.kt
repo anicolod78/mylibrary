@@ -1,4 +1,4 @@
-package it.tndigit.mylibrary
+package it.anicolod.mylibrary
 
 import io.flutter.embedding.android.FlutterActivity
 
